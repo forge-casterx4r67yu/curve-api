@@ -16,7 +16,7 @@ const web3 = new Web3(configs.zksync.rpcUrl);
 export default async ({ version }) => {
   const config = configs.zksync;
 
-  const poolData = (await getAllCurvePoolsData(['bsc'])).filter(({ registryId }) => (
+  const poolData = (await getAllCurvePoolsData(['zksync'])).filter(({ registryId }) => (
     version === 'crypto' ?
       registryId.endsWith('crypto') :
       !registryId.endsWith('crypto')
